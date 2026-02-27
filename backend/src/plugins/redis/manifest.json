@@ -1,0 +1,19 @@
+{
+  "name": "redis",
+  "displayName": "Redis",
+  "version": "1.0.0",
+  "category": "database",
+  "supportsHorizontalScaling": false,
+  "engineCompatibility": ">=1.0.0",
+  "entrypoint": "index.js",
+  "minimumResources": { "cpu": 1, "memoryMB": 256, "storageMB": 1024 },
+  "configSchema": {
+    "type": "object",
+    "required": ["version"],
+    "properties": {
+      "version": { "type": "string", "enum": ["6", "7"], "default": "7" },
+      "maxMemoryMB": { "type": "integer", "minimum": 64, "default": 256 },
+      "persistence": { "type": "string", "enum": ["no", "rdb", "aof"], "default": "rdb" }
+    }
+  }
+}

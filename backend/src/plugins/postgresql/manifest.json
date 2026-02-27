@@ -1,0 +1,19 @@
+{
+  "name": "postgresql",
+  "displayName": "PostgreSQL",
+  "version": "1.0.0",
+  "category": "database",
+  "supportsHorizontalScaling": false,
+  "engineCompatibility": ">=1.0.0",
+  "entrypoint": "index.js",
+  "minimumResources": { "cpu": 1, "memoryMB": 512, "storageMB": 2048 },
+  "configSchema": {
+    "type": "object",
+    "required": ["version"],
+    "properties": {
+      "version": { "type": "string", "enum": ["14", "15", "16"], "default": "16" },
+      "maxConnections": { "type": "integer", "minimum": 10, "maximum": 1000, "default": 100 },
+      "extensions": { "type": "array", "items": { "type": "string" }, "default": [] }
+    }
+  }
+}

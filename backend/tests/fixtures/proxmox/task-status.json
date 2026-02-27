@@ -1,0 +1,38 @@
+{
+  "running": {
+    "data": {
+      "status": "running",
+      "upid": "UPID:pve01:00001234:00ABCDEF:67890ABC:qmcreate:100:root@pam:",
+      "node": "pve01",
+      "pid": 1234,
+      "pstart": 11259375,
+      "starttime": 1700000000,
+      "type": "qmcreate",
+      "id": "100",
+      "user": "root@pam"
+    }
+  },
+  "stopped_ok": {
+    "data": {
+      "status": "stopped",
+      "exitstatus": "OK",
+      "upid": "UPID:pve01:00001234:00ABCDEF:67890ABC:qmcreate:100:root@pam:",
+      "node": "pve01",
+      "pid": 1234,
+      "pstart": 11259375,
+      "starttime": 1700000000,
+      "endtime": 1700000010,
+      "type": "qmcreate",
+      "id": "100",
+      "user": "root@pam"
+    }
+  },
+  "stopped_error": {
+    "data": {
+      "status": "stopped",
+      "exitstatus": "ERROR: VM 100 already exists",
+      "upid": "UPID:pve01:00001234:00ABCDEF:67890ABC:qmcreate:100:root@pam:",
+      "node": "pve01"
+    }
+  }
+}

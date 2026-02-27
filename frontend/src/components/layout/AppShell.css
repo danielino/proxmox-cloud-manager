@@ -1,0 +1,100 @@
+/* ── Custom sidebar nav ─────────────────────────────────────────────────── */
+
+.nav-sidebar {
+  width: 100%;
+  padding: 6px 0;
+  font-family: var(--pf-v5-global--FontFamily--sans-serif, 'RedHatText', sans-serif);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  height: 26px;
+  gap: 4px;
+  padding-right: 10px;
+  cursor: pointer;
+  font-size: 0.775rem;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  border-radius: 3px;
+  margin: 1px 6px;
+  color: #c9c9c9;
+  transition: background 0.1s;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.nav-item.active {
+  background: #0066cc;
+  color: #fff;
+}
+
+.nav-item .nav-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.nav-item .nav-dim {
+  font-size: 0.7rem;
+  color: #6a6e73;
+  flex-shrink: 0;
+}
+
+.nav-item.active .nav-dim {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.nav-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  font-size: 0.6rem;
+  opacity: 0.6;
+  border-radius: 2px;
+}
+
+.nav-toggle:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.nav-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.nav-separator {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 6px 10px;
+}
+
+.nav-section-header {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6a6e73;
+  padding: 10px 14px 4px;
+}
+
+/* Inventory drag-and-drop */
+
+.inv-drop-target > .nav-item {
+  outline: 2px dashed #0066cc;
+  outline-offset: -2px;
+  background: rgba(0, 102, 204, 0.12);
+}
